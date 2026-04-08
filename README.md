@@ -32,5 +32,5 @@ The models were evaluated using recall, ROC AUC, and confusion matrix analysis. 
 - `churn_prediction.ipynb`: full notebook with analysis and modeling
 - `requirements.txt`: Python libraries used
 
-- ## Business relevance
+## Business relevance
 This project shows how machine learning can support customer retention by identifying customers who are more likely to churn.
